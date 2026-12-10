@@ -395,8 +395,8 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
-  jumpForce: 10
-  gravityModifier: 1
+  jumpForce: 700
+  gravityModifier: 2
   isOnGround: 1
   gameOver: 0
 --- !u!1 &534669902
